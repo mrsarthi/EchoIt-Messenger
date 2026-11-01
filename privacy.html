@@ -17,7 +17,7 @@
       <a href="terms.html">Terms of Use</a>
     </nav>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version 1 · In effect from 17 October 2026 · Updated 18 October 2026 · Applies to EchoIt 0.7.1 and later</p>
+    <p class="meta">Version 2 · In effect from 1 November 2026 · Applies to EchoIt 0.7.1 and later</p>
   </header>
 
   <section class="short">
@@ -31,6 +31,9 @@
         gone; your recovery phrase brings back who you are, not your messages.</li>
       <li>The people you talk to receive what you send, your name and picture, and <strong>when you are
         online, typing, or have read their messages</strong>. These can't be hidden yet.</li>
+      <li>When your devices connect directly, the people you talk to — and anyone who has your ticket and sends
+        you a request — <strong>can see your device's internet (IP) address</strong>. To hide it, turn on
+        <a href="#your-address">Always go through the helper</a>.</li>
       <li>To find your friend's device, EchoIt uses a <strong>connection helper</strong> and an
         <strong>address directory</strong>, run by Number&nbsp;0 (until mid-November 2026 the helper is
         <a href="#own-helper">ours</a>). They see your device's internet address and when it is online, never
@@ -69,7 +72,9 @@
     <strong>Who you talked to and when is not encrypted on your device.</strong> Someone with access to
     your device's files could see that you had a conversation, with whom, and when — but not what was said.
     And anyone holding your <em>unlocked</em> device can simply open EchoIt. A lock screen PIN or password is
-    what protects you here.
+    what protects you here, and you can also turn on EchoIt's <strong>app lock</strong> (Settings → App lock),
+    which asks for your device's own fingerprint, face, PIN or pattern before showing your chats. Your device
+    does that check; EchoIt only learns whether it matched, and nothing is sent anywhere.
   </p>
   <p>
     There is no copy anywhere else, so <strong>nobody can restore your history for you</strong> — not us,
@@ -82,12 +87,33 @@
     <li>what you send them — messages, reactions, photos, videos and files</li>
     <li>the name and picture you chose, and any change to them</li>
     <li>when you are online, when you are typing, and when you have read their messages</li>
+    <li>your device's internet (IP) address, when your devices connect directly — see below</li>
   </ul>
   <p>
     There is no setting to hide your online status, typing or read receipts yet.
     What you send is theirs to keep: <strong>deleting a message, a chat or a contact only removes it from
     your device</strong>. Removing or blocking someone happens on your device only, and they are not told.
   </p>
+
+  <h3 id="your-address">Your internet address</h3>
+  <p>
+    Most of the time, EchoIt connects your device straight to the other person's. That is what makes it fast
+    and keeps your messages off servers — but <strong>a direct connection lets each device see the other's
+    internet (IP) address</strong>. An internet address can show roughly where you are, often your town, and
+    which internet provider you use. It does not show your name or your street address.
+  </p>
+  <ul>
+    <li><strong>Who can see it:</strong> the people you talk to, and anyone who has your ticket and sends you a
+      request, even if you never accept it.</li>
+    <li><strong>Your ticket does not contain it</strong> (since EchoIt 0.7.2), so a ticket that is passed
+      around or posted does not give it away by itself.</li>
+    <li><strong>People you block or remove are turned away</strong> when they try to connect (since 0.7.2).
+      For a split second while that happens, their device may still be shown your address.</li>
+    <li><strong>To hide it from everyone you talk to</strong>, turn on <strong>Settings → Connecting → Always go
+      through the helper</strong> (since 0.7.2). Everything then travels through the connection helper instead,
+      which is slower, especially for large files. The helper still sees your address, as it always does.
+      A VPN also hides it.</li>
+  </ul>
 
   <h2>What leaves your device, and who can see it</h2>
   <p>
@@ -178,6 +204,7 @@
     <li><strong>Notifications</strong> — to tell you about new messages and files.</li>
     <li><strong>Running while open</strong> — Android shows a notification that EchoIt is running, so it can keep receiving while you use your phone.</li>
     <li><strong>Files you choose</strong> — only the file you pick when you send one, and the place you choose when you save one.</li>
+    <li><strong>Fingerprint or face</strong> — only if you turn on the app lock. Your phone checks it; EchoIt only learns whether it matched.</li>
   </ul>
 
   <h2>This website</h2>

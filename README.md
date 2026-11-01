@@ -11,12 +11,20 @@ source lives separately.
 
 ## Download
 
-Latest release: **[v0.7.1 — beta](https://github.com/mrsarthi/EchoIt-Messenger/releases/latest)**
+Latest release: **[v0.7.2 — beta](https://github.com/mrsarthi/EchoIt-Messenger/releases/latest)**
 
 | Platform | File |
 | :--- | :--- |
-| **Windows** | `EchoIt_0.7.1_x64-setup.exe` — or update from **Settings** in the app |
-| **Android** | `EchoIt_0.7.1_aarch64.apk` — 64-bit ARM, which is nearly every phone made since about 2018 |
+| **Windows** | `EchoIt_0.7.2_x64-setup.exe` — or update from **Settings** in the app |
+| **Android** | `EchoIt_0.7.2_aarch64.apk` — 64-bit ARM, which is nearly every phone made since about 2018 |
+
+To check your download is the real one, compare its SHA-256 (on Windows:
+`Get-FileHash <file>` in PowerShell):
+
+```
+ab4587841bb249012c1203af2414944fe8b6efe0ca40af0ea31c8dcb9505d89a  EchoIt_0.7.2_x64-setup.exe
+417116d6233a24d17ae30179261312669e6726a46c971b0ec852325be0cfec3a  EchoIt_0.7.2_aarch64.apk
+```
 
 On Android you will need to allow installing from an unknown source. The build
 is signed, so later updates install over the top and keep your messages.
@@ -109,11 +117,11 @@ Stated plainly, because finding out later is worse:
 - **One-to-one only** — no groups yet.
 - **Sending files from a phone** has had less testing than from a computer. If
   something misbehaves, please say so.
-- **Someone you removed may still see you as online** while you both have
-  EchoIt open.
+- **On some phones you may need to tap Unlock** when you come back to a locked
+  EchoIt.
 - **Update before mid-November 2026.** The connection helper that EchoIt 0.7.0
   and earlier rely on is switched off then; after that they cannot connect to
-  anyone on a different network. 0.7.1 moves to a new helper by itself.
+  anyone on a different network. 0.7.1 and later move to a new helper by themselves.
 
 ---
 
